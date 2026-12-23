@@ -1,9 +1,110 @@
-<!DOCTYPE html><html lang="en" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Poetry | Sourabh Nandal</title>
-<script>document.documentElement.dataset.theme=localStorage.getItem('theme')||'dark'</script>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/styles.css"></head><body>
-<div id="prog"></div><canvas id="bg"></canvas>
-<nav><a class="logo" href="index.html">SOURABH NANDAL</a><div class="links" id="menu"><a href="index.html">Home</a><a href="about.html">About</a><a href="skills.html">Skills</a><a href="projects.html">Projects</a><a href="poetry.html">Poetry</a><a href="contact.html">Contact</a></div><button id="th" aria-label="Toggle light and dark theme"><i></i><b></b></button><a class="venom cv" href="assets/Sourabh_Nandal_CV.pdf" download>Download CV</a><button id="burger" aria-label="Menu" aria-expanded="false">Menu</button></nav>
-<main><section class="hero" style="min-height:40vh" data-title="Poetry"><h1 data-split>WORDS BETWEEN THE LINES.</h1></section><section class="stage" data-title="Poetry book"><div class="book" id="book" aria-label="Poetry book"></div><div class="ctl"><button class="venom" id="prev">Previous</button><button class="venom" id="next">Next</button></div><p class="mono">Use the buttons or the arrow keys to turn the pages.</p></section></main>
-<footer><div class="fbig" aria-hidden="true">SOURABH NANDAL</div><span class="mono">B.Tech CSE, KL University</span><div class="fl"><a href="index.html">Home</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a><a href="#">Back to top</a></div><div class="bloom"><button class="tg">Share</button><span class="opts"><button data-c>Copy link</button><a class="mono" data-x target="_blank" rel="noopener"><button>X</button></a><a class="mono" data-w target="_blank" rel="noopener"><button>WhatsApp</button></a></span></div></footer>
-<button id="tour" class="venom">Tour</button><div id="tip"><span id="tt"></span><button id="pv">Back</button><button id="nx">Next</button><button id="cl">Close</button></div>
-<script src="js/animations.js"></script><script src="js/main.js"></script><script src="js/poetry.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Poetry | Sourabh Nandal</title>
+  <script>document.documentElement.dataset.theme=localStorage.getItem('theme')||'dark'</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Cormorant+Garamond:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/glass.css">
+  <link rel="stylesheet" href="css/vision.css">
+</head>
+<body class="poetry-page">
+<div id="prog" aria-hidden="true"></div>
+<canvas id="bg" aria-hidden="true"></canvas>
+<nav>
+  <a class="logo" href="index.html">SOURABH NANDAL</a>
+  <div class="links" id="menu">
+    <a href="index.html">Home</a><a href="about.html">About</a><a href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a><a href="poetry.html">Poetry</a><a href="contact.html">Contact</a>
+  </div>
+  <button id="th" aria-label="Toggle light and dark theme"><i></i><b></b></button>
+  <button id="burger" aria-label="Menu" aria-expanded="false">Menu</button>
+</nav>
+<main class="poetry-main">
+  <header class="poetry-masthead">
+    <p class="poetry-overline">A private collection · five poems</p>
+    <h1>Words between the lines</h1>
+    <p>Written slowly, kept on paper.</p>
+  </header>
+  <section class="poem-stack" aria-label="Poems by Sourabh Nandal">
+    <article class="poem-sheet">
+      <p class="poem-number">I · COFFEE &amp; CONFESSION</p>
+      <h2>A Cup of Beautiful Ruin</h2>
+      <p class="poem-subtitle">The confession of a coffee addict</p>
+      <div class="poem-hand">
+        <p>I never fell in love with coffee;<br>at least, that's what I used to say.<br>It was just a cup to start the morning,<br>just something to get me through the day.</p>
+        <p>But somewhere between the bitter sips<br>and the nights that never seemed to end,<br>I began to tell my darkest secrets<br>to a cup instead of a friend.</p>
+        <p>The clock struck three; I brewed another.<br>The world slept on; my thoughts grew loud.<br>The coffee warmed my trembling fingers<br>while silence wrapped itself around.</p>
+        <p>And God, how strange, this little addiction<br>how something bitter could taste like peace.<br>How I could drown a thousand thoughts in a cup<br>and still find no lasting release.</p>
+        <p>I loved its warmth, I craved its presence,<br>its bitter kiss, its dark perfume.<br>I'd drink away the weight of yesterday<br>and wake to find the same old gloom.</p>
+        <p>Perhaps it wasn't coffee that I needed.<br>Perhaps it wasn't caffeine at all.<br>Perhaps I just needed something constant<br>when everything else felt bound to fall.</p>
+        <p>So pour me another, just one more tonight;<br>let the steam rise slowly through the air.<br>For I have learned to live with bitter things<br>it's the empty cup I cannot bear.</p>
+      </div>
+      <p class="poem-signature">— BLAZE</p>
+    </article>
+    <article class="poem-sheet">
+      <p class="poem-number">II · THE VERDICT</p>
+      <h2>Being Called the Culprit</h2>
+      <p class="poem-subtitle">Without knowing the crime</p>
+      <div class="poem-hand">
+        <p>I asked for the reason.<br>Not the punishment.<br>Not forgiveness first.<br>I just didn't know what I did.</p>
+        <p>They say the case was settled long ago,<br>the verdict written before I arrived.<br>The records belong to a life I cannot recall,<br>yet somehow, I am the one serving the time.</p>
+        <p>But tell me, God,<br>how am I supposed to pay<br>for something I cannot recall?</p>
+        <p class="poem-emphasis">How do I accept a sentence<br>when I don't even know the crime?</p>
+        <p>If I was guilty once,<br>then let me know what I did.<br>Why must the person I am today<br>suffer for a life I cannot remember?<br>Why must I answer for someone<br>I don't even know?</p>
+        <p>I am not asking for forgiveness.<br>I am only asking to understand.<br>I am tired, God,<br>of carrying the blame<br>for a crime you never told me.</p>
+      </div>
+      <p class="poem-signature">— BLAZE</p>
+    </article>
+    <article class="poem-sheet">
+      <p class="poem-number">III · MANY BEGINNINGS</p>
+      <h2>Jack of All Trades</h2>
+      <div class="poem-hand">
+        <p>I am a house with a hundred doors,<br>each one open, none called home.<br>I drift across these borrowed floors<br>like a guest, polite and alone.</p>
+        <p>Guitar strings sleep beneath the dust,<br>the paintbrush hardens, stiff and dry.<br>I plant my seeds in every field<br>and leave before the corn is high.</p>
+        <p>Somewhere a man has loved one craft<br>for forty years, and made it home.<br>His hands are roots, deep and sure;<br>I am only drifting foam.</p>
+        <p>They say “master of none,” and stop,<br>as if the saying ends in shame,<br>but the line runs on often better than one.<br>Maybe the sky needs no single name.</p>
+        <p>I started guitar at fifteen, quit at sixteen.<br>Painting, then coding, then a language I only know<br>how to say “sorry” in.<br>My shelves are full of beginnings.<br>Not one of them has an ending.</p>
+      </div>
+      <p class="poem-signature">— BLAZE</p>
+    </article>
+    <article class="poem-sheet">
+      <p class="poem-number">IV · STUDY BREAK</p>
+      <h2>What Doesn't Kill You Makes You Stare at the Same Page for an Hour</h2>
+      <div class="poem-hand">
+        <p>The words march on; I stay behind,<br>A willing fool, a vacant mind.<br>The page grows old, the clock moves fast—<br>I've read this line a thousand past.</p>
+        <p>O, cruel textbook, cursed design,<br>What ancient curse has made you mine?<br>The letters blur, the meanings flee,<br>This page has learned to torture me.</p>
+        <p>My coffee's cold. My hope has fled.<br>Three separate thoughts, all left for dead.<br>I came for wisdom, armed with pride;<br>The textbook won. My brain resigned.</p>
+        <p>I underline what I don't know,<br>Then underline it, just for show.<br>If ignorance could earn a degree,<br>The valedictorian would be me.</p>
+        <p>O, cruel exam, approach with grace;<br>I'll meet my doom with a straight face.<br>My notes are neat, my mind is blank,<br>My last remaining brain cell sank.</p>
+        <p>Yet dawn shall break, and I shall rise,<br>With sleepless hope and bloodshot eyes.<br>I'll face the test, composed and wise—<br>Still knowing nothing, but in bold and underlined.</p>
+      </div>
+      <p class="poem-signature">— BLAZE</p>
+    </article>
+    <article class="poem-sheet">
+      <p class="poem-number">V · 2AM WINDOW</p>
+      <h2>Yes, Yes, I Love You...</h2>
+      <div class="poem-hand">
+        <p>Yes, yes, I love you—must I say it again?<br>Shall I write it in ink, or engrave it with a pen?<br>Shall I carve it in marble, announce it at sea,<br>Or hire a brass band to sing it for me?</p>
+        <p>I've memorised the freckles you pretend not to show,<br>The face that you make when you're saying no.<br>I've studied your habits, your quirks, your replies<br>I could write a thesis on the roll of your eyes.</p>
+        <p>I've made you the subject of poems and prose,<br>The plot of my dreams and the punchline of those.<br>The moon has heard stories, the stars know your name;<br>At this point, the heavens are bored of my claims.</p>
+        <p>So yes, yes, I love you; the answer is true.<br>I've run out of metaphors, darling, for you.<br>If love were an exam, I'd still take it anew<br>Though I've written it a thousand times,<br>I'd still choose the question: Do you?</p>
+      </div>
+      <p class="poem-signature">— BLAZE</p>
+    </article>
+  </section>
+</main>
+<footer>
+  <div class="fbig" aria-hidden="true">SOURABH NANDAL</div>
+  <span class="mono">B.Tech CSE, KL University</span>
+  <div class="fl"><a href="index.html">Home</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a><a href="#">Back to top</a></div>
+  <div class="bloom"><button class="tg" aria-expanded="false">Share this page</button><span class="opts"><button data-c>Copy website link</button><button data-native>Share link</button><a class="mono" data-x target="_blank" rel="noopener">X</a><a class="mono" data-w target="_blank" rel="noopener">WhatsApp</a></span></div>
+</footer>
+<button id="tour" class="venom">Tour</button>
+<div id="tip"><span id="tt"></span><button id="pv">Back</button><button id="nx">Next</button><button id="cl">Close</button></div>
+<script src="js/animations.js"></script><script src="js/main.js"></script>
+</body>
+</html>
